@@ -1,0 +1,5 @@
+.home__container{
+    height: calc(100vh - 64px);
+    padding: 24px;
+    background-color: #f3f4f6;
+}

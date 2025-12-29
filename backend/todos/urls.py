@@ -1,0 +1,11 @@
+from django.urls import path
+from .views import TodoListCreateView, TodoRetrieveUpdateDestroyView, ProfileRetrieveUpdateView
+
+urlpatterns = [
+    # Todos
+    path('todos/', TodoListCreateView.as_view(), name='todo-list-create'),
+    path('todos/<int:pk>/', TodoRetrieveUpdateDestroyView.as_view(), name='todo-detail'),
+
+    # Profile
+    path('profile/', ProfileRetrieveUpdateView.as_view(), name='profile-detail'),
+]
